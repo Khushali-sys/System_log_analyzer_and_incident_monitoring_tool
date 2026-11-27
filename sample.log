@@ -1,0 +1,11 @@
+2026-10-30 08:00:01 [INFO] Application service started
+2026-10-30 08:02:15 [WARNING] Disk space is below 20 percent
+2026-10-30 08:04:42 [ERROR] Database connection timeout
+2026-10-30 08:05:10 [INFO] Retrying database connection
+2026-10-30 08:06:43 [ERROR] Database connection timeout
+2026-10-30 08:10:00 [WARNING] High memory usage detected
+2026-10-31 09:00:20 [INFO] User authentication succeeded
+2026-10-31 09:03:45 [ERROR] Failed login attempt from 192.168.1.34
+2026-10-31 09:04:52 [ERROR] Database connection timeout
+2026-10-31 09:10:01 [INFO] Daily backup completed
+This malformed entry is intentionally ignored by the parser
